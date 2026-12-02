@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # Created By: Emmanuella Taiwo
 # created on 2nd december, 2026
-# This program list all possible two numbers that add up to 60 
-# in a nested loop and with compound boolean expressions 
+# This program list all possible two numbers that add up to 60
+# in a nested loop and with compound boolean expressions
 
 
 def main():
